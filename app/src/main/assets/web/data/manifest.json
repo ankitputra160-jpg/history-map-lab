@@ -1,0 +1,123 @@
+{
+  "schema_version": 1,
+  "note_hi": "सभी मॉड्यूल अभी 'pending' हैं। कोई रिकॉर्ड तब तक verified नहीं माना जाएगा जब तक उसका स्रोत, लाइसेंस और जाँच-तारीख दर्ज न हो।",
+  "modules": [
+    {
+      "id": "states",
+      "name_hi": "राज्य और केंद्रशासित प्रदेश",
+      "name_en": "States and Union Territories",
+      "path": "data/states/",
+      "status": "pending",
+      "source": null,
+      "last_verified": null
+    },
+    {
+      "id": "districts",
+      "name_hi": "जिले",
+      "name_en": "Districts",
+      "path": "data/districts/",
+      "status": "pending",
+      "source": null,
+      "last_verified": null
+    },
+    {
+      "id": "rivers",
+      "name_hi": "नदियाँ",
+      "name_en": "Rivers",
+      "path": "data/rivers/",
+      "status": "pending",
+      "source": null,
+      "last_verified": null
+    },
+    {
+      "id": "tributaries",
+      "name_hi": "सहायक नदियाँ",
+      "name_en": "Tributaries",
+      "path": "data/tributaries/",
+      "status": "pending",
+      "source": null,
+      "last_verified": null
+    },
+    {
+      "id": "dams",
+      "name_hi": "बाँध",
+      "name_en": "Dams",
+      "path": "data/dams/",
+      "status": "pending",
+      "source": null,
+      "last_verified": null
+    },
+    {
+      "id": "lakes",
+      "name_hi": "झीलें",
+      "name_en": "Lakes",
+      "path": "data/lakes/",
+      "status": "pending",
+      "source": null,
+      "last_verified": null
+    },
+    {
+      "id": "mountains",
+      "name_hi": "पर्वत और दर्रे",
+      "name_en": "Mountains and Passes",
+      "path": "data/mountains/",
+      "status": "pending",
+      "source": null,
+      "last_verified": null
+    },
+    {
+      "id": "national_parks",
+      "name_hi": "राष्ट्रीय उद्यान और अभयारण्य",
+      "name_en": "National Parks and Sanctuaries",
+      "path": "data/national_parks/",
+      "status": "pending",
+      "source": null,
+      "last_verified": null
+    },
+    {
+      "id": "historical_sites",
+      "name_hi": "ऐतिहासिक स्थल",
+      "name_en": "Historical Sites",
+      "path": "data/historical_sites/",
+      "status": "pending",
+      "source": null,
+      "last_verified": null
+    },
+    {
+      "id": "dynasties",
+      "name_hi": "वंश और शासक",
+      "name_en": "Dynasties and Rulers",
+      "path": "data/dynasties/",
+      "status": "pending",
+      "source": null,
+      "last_verified": null
+    },
+    {
+      "id": "battles",
+      "name_hi": "युद्ध और घटनाएँ",
+      "name_en": "Battles and Events",
+      "path": "data/battles/",
+      "status": "pending",
+      "source": null,
+      "last_verified": null
+    },
+    {
+      "id": "culture",
+      "name_hi": "संस्कृति",
+      "name_en": "Culture",
+      "path": "data/culture/",
+      "status": "pending",
+      "source": null,
+      "last_verified": null
+    },
+    {
+      "id": "industries",
+      "name_hi": "उद्योग और खनिज",
+      "name_en": "Industries and Minerals",
+      "path": "data/industries/",
+      "status": "pending",
+      "source": null,
+      "last_verified": null
+    }
+  ]
+}

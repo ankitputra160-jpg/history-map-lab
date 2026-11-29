@@ -1,0 +1,19 @@
+# Gradle / Android build outputs
+.gradle/
+build/
+app/build/
+local.properties
+*.apk
+*.aab
+
+# IDE files
+.idea/
+*.iml
+
+# Keystores & signing secrets (never commit)
+*.jks
+*.keystore
+keystore.properties
+
+# Fetched third-party web libraries (downloaded & hash-verified at build time)
+app/src/main/assets/web/lib/leaflet/
