@@ -1,0 +1,648 @@
+{
+  "schema_version": 1,
+  "source": "History_Map_Lab_Final_Fixed_Research.txt",
+  "verification_status": "pending",
+  "note_hi": "केवल एक-राज्य उत्तर वाले सवाल शामिल किए गए हैं (बहु-राज्य नदियाँ/दर्रे बाहर रखे गए हैं)।",
+  "items": [
+    {
+      "id": "cap_br",
+      "category": "capitals",
+      "category_hi": "राजधानियाँ",
+      "question_hi": "पटना किस राज्य की राजधानी है?",
+      "answer_state_id": "state_br",
+      "explanation_hi": "पटना → बिहार — गंगा के मैदान में स्थित प्राचीन मगध क्षेत्र।"
+    },
+    {
+      "id": "cap_up",
+      "category": "capitals",
+      "category_hi": "राजधानियाँ",
+      "question_hi": "लखनऊ किस राज्य की राजधानी है?",
+      "answer_state_id": "state_up",
+      "explanation_hi": "लखनऊ → उत्तर प्रदेश — गोमती नदी के तट पर स्थित।"
+    },
+    {
+      "id": "cap_ap",
+      "category": "capitals",
+      "category_hi": "राजधानियाँ",
+      "question_hi": "अमरावती किस राज्य की राजधानी है?",
+      "answer_state_id": "state_ap",
+      "explanation_hi": "अमरावती → आंध्र प्रदेश — 2026 संशोधन से कानूनी राजधानी।"
+    },
+    {
+      "id": "cap_ts",
+      "category": "capitals",
+      "category_hi": "राजधानियाँ",
+      "question_hi": "हैदराबाद किस राज्य की राजधानी है?",
+      "answer_state_id": "state_ts",
+      "explanation_hi": "हैदराबाद → तेलंगाना — मूसी नदी के किनारे स्थित।"
+    },
+    {
+      "id": "cap_as",
+      "category": "capitals",
+      "category_hi": "राजधानियाँ",
+      "question_hi": "दिसपुर किस राज्य की राजधानी है?",
+      "answer_state_id": "state_as",
+      "explanation_hi": "दिसपुर → असम — गुवाहाटी के भीतर स्थित राजधानी।"
+    },
+    {
+      "id": "cap_ar",
+      "category": "capitals",
+      "category_hi": "राजधानियाँ",
+      "question_hi": "ईटानगर किस राज्य की राजधानी है?",
+      "answer_state_id": "state_ar",
+      "explanation_hi": "ईटानगर → अरुणाचल प्रदेश।"
+    },
+    {
+      "id": "cap_mn",
+      "category": "capitals",
+      "category_hi": "राजधानियाँ",
+      "question_hi": "इम्फाल किस राज्य की राजधानी है?",
+      "answer_state_id": "state_mn",
+      "explanation_hi": "इम्फाल → मणिपुर।"
+    },
+    {
+      "id": "cap_mz",
+      "category": "capitals",
+      "category_hi": "राजधानियाँ",
+      "question_hi": "आइज़ोल किस राज्य की राजधानी है?",
+      "answer_state_id": "state_mz",
+      "explanation_hi": "आइज़ोल → मिज़ोरम।"
+    },
+    {
+      "id": "cap_nl",
+      "category": "capitals",
+      "category_hi": "राजधानियाँ",
+      "question_hi": "कोहिमा किस राज्य की राजधानी है?",
+      "answer_state_id": "state_nl",
+      "explanation_hi": "कोहिमा → नागालैंड।"
+    },
+    {
+      "id": "cap_tr",
+      "category": "capitals",
+      "category_hi": "राजधानियाँ",
+      "question_hi": "अगरतला किस राज्य की राजधानी है?",
+      "answer_state_id": "state_tr",
+      "explanation_hi": "अगरतला → त्रिपुरा।"
+    },
+    {
+      "id": "cap_ml",
+      "category": "capitals",
+      "category_hi": "राजधानियाँ",
+      "question_hi": "शिलांग किस राज्य की राजधानी है?",
+      "answer_state_id": "state_ml",
+      "explanation_hi": "शिलांग → मेघालय — 'पूर्व का स्कॉटलैंड'।"
+    },
+    {
+      "id": "cap_sk",
+      "category": "capitals",
+      "category_hi": "राजधानियाँ",
+      "question_hi": "गंगटोक किस राज्य की राजधानी है?",
+      "answer_state_id": "state_sk",
+      "explanation_hi": "गंगटोक → सिक्किम।"
+    },
+    {
+      "id": "cap_la",
+      "category": "capitals",
+      "category_hi": "राजधानियाँ",
+      "question_hi": "लेह किस केंद्रशासित प्रदेश की राजधानी है?",
+      "answer_state_id": "ut_la",
+      "explanation_hi": "लेह → लद्दाख — सिंधु नदी की घाटी में स्थित।"
+    },
+    {
+      "id": "cap_ld",
+      "category": "capitals",
+      "category_hi": "राजधानियाँ",
+      "question_hi": "कवरत्ती किस केंद्रशासित प्रदेश की राजधानी है?",
+      "answer_state_id": "ut_ld",
+      "explanation_hi": "कवरत्ती → लक्षद्वीप।"
+    },
+    {
+      "id": "cap_an",
+      "category": "capitals",
+      "category_hi": "राजधानियाँ",
+      "question_hi": "श्री विजयपुरम (पोर्ट ब्लेयर) किस केंद्रशासित प्रदेश की राजधानी है?",
+      "answer_state_id": "ut_an",
+      "explanation_hi": "श्री विजयपुरम → अंडमान और निकोबार द्वीप समूह।"
+    },
+    {
+      "id": "cap_dnhdd",
+      "category": "capitals",
+      "category_hi": "राजधानियाँ",
+      "question_hi": "दमन किस केंद्रशासित प्रदेश की राजधानी है?",
+      "answer_state_id": "ut_dnhdd",
+      "explanation_hi": "दमन → दादरा और नगर हवेली और दमन और दीव।"
+    },
+    {
+      "id": "cap_cg",
+      "category": "capitals",
+      "category_hi": "राजधानियाँ",
+      "question_hi": "रायपुर किस राज्य की राजधानी है?",
+      "answer_state_id": "state_cg",
+      "explanation_hi": "रायपुर → छत्तीसगढ़।"
+    },
+    {
+      "id": "cap_jh",
+      "category": "capitals",
+      "category_hi": "राजधानियाँ",
+      "question_hi": "राँची किस राज्य की राजधानी है?",
+      "answer_state_id": "state_jh",
+      "explanation_hi": "राँची → झारखंड।"
+    },
+    {
+      "id": "np_corbett",
+      "category": "parks",
+      "category_hi": "National Parks",
+      "question_hi": "जिम कॉर्बेट राष्ट्रीय उद्यान कहाँ स्थित है?",
+      "answer_state_id": "state_uk",
+      "explanation_hi": "जिम कॉर्बेट → उत्तराखंड — भारत का पहला राष्ट्रीय उद्यान (1936)।"
+    },
+    {
+      "id": "np_dudhwa",
+      "category": "parks",
+      "category_hi": "National Parks",
+      "question_hi": "दुधवा राष्ट्रीय उद्यान कहाँ स्थित है?",
+      "answer_state_id": "state_up",
+      "explanation_hi": "दुधवा → उत्तर प्रदेश (लखीमपुर खीरी) — UP का एकमात्र NP।"
+    },
+    {
+      "id": "np_hemis",
+      "category": "parks",
+      "category_hi": "National Parks",
+      "question_hi": "हेमिस राष्ट्रीय उद्यान (भारत का सबसे बड़ा NP) कहाँ है?",
+      "answer_state_id": "ut_la",
+      "explanation_hi": "हेमिस → लद्दाख — हिम तेंदुए (Snow Leopard) के लिए प्रसिद्ध।"
+    },
+    {
+      "id": "np_kaziranga",
+      "category": "parks",
+      "category_hi": "National Parks",
+      "question_hi": "काजीरंगा राष्ट्रीय उद्यान कहाँ स्थित है?",
+      "answer_state_id": "state_as",
+      "explanation_hi": "काजीरंगा → असम — एक सींग वाले गैंडे के लिए विश्व प्रसिद्ध।"
+    },
+    {
+      "id": "np_keibul",
+      "category": "parks",
+      "category_hi": "National Parks",
+      "question_hi": "केबुल लामजाओ (विश्व का एकमात्र तैरता NP) कहाँ है?",
+      "answer_state_id": "state_mn",
+      "explanation_hi": "केबुल लामजाओ → मणिपुर (लोकटक झील) — संगाई हिरण का घर।"
+    },
+    {
+      "id": "np_gir",
+      "category": "parks",
+      "category_hi": "National Parks",
+      "question_hi": "गिर राष्ट्रीय उद्यान (एशियाई बब्बर शेर) कहाँ है?",
+      "answer_state_id": "state_gj",
+      "explanation_hi": "गिर → गुजरात — एशियाई शेरों का एकमात्र प्राकृतिक निवास।"
+    },
+    {
+      "id": "np_kuno",
+      "category": "parks",
+      "category_hi": "National Parks",
+      "question_hi": "कूनो राष्ट्रीय उद्यान (चीता पुनर्वास) कहाँ है?",
+      "answer_state_id": "state_mp",
+      "explanation_hi": "कूनो → मध्य प्रदेश (श्योपुर) — नामीबिया व दक्षिण अफ्रीका से चीते बसाए गए।"
+    },
+    {
+      "id": "np_keoladeo",
+      "category": "parks",
+      "category_hi": "National Parks",
+      "question_hi": "केवलादेव घाना राष्ट्रीय उद्यान कहाँ स्थित है?",
+      "answer_state_id": "state_rj",
+      "explanation_hi": "केवलादेव → राजस्थान (भरतपुर) — प्रवासी पक्षियों का स्वर्ग।"
+    },
+    {
+      "id": "np_simlipal",
+      "category": "parks",
+      "category_hi": "National Parks",
+      "question_hi": "सिमलीपाल राष्ट्रीय उद्यान (काले बाघ) कहाँ है?",
+      "answer_state_id": "state_od",
+      "explanation_hi": "सिमलीपाल → ओडिशा (मयूरभंज)।"
+    },
+    {
+      "id": "np_sundarban",
+      "category": "parks",
+      "category_hi": "National Parks",
+      "question_hi": "सुंदरबन राष्ट्रीय उद्यान कहाँ स्थित है?",
+      "answer_state_id": "state_wb",
+      "explanation_hi": "सुंदरबन → पश्चिम बंगाल — रॉयल बंगाल टाइगर और मैंग्रोव वन।"
+    },
+    {
+      "id": "np_valmiki",
+      "category": "parks",
+      "category_hi": "National Parks",
+      "question_hi": "वाल्मीकि राष्ट्रीय उद्यान कहाँ स्थित है?",
+      "answer_state_id": "state_br",
+      "explanation_hi": "वाल्मीकि → बिहार (पश्चिमी चंपारण) — बिहार का एकमात्र NP।"
+    },
+    {
+      "id": "np_betla",
+      "category": "parks",
+      "category_hi": "National Parks",
+      "question_hi": "बेतला राष्ट्रीय उद्यान कहाँ स्थित है?",
+      "answer_state_id": "state_jh",
+      "explanation_hi": "बेतला → झारखंड (लातेहार/पलामू) — 1932 में पहली बाघ गणना।"
+    },
+    {
+      "id": "np_dachigam",
+      "category": "parks",
+      "category_hi": "National Parks",
+      "question_hi": "दाचीगाम राष्ट्रीय उद्यान (हंगुल मृग) कहाँ है?",
+      "answer_state_id": "ut_jk",
+      "explanation_hi": "दाचीगाम → जम्मू और कश्मीर।"
+    },
+    {
+      "id": "np_silent",
+      "category": "parks",
+      "category_hi": "National Parks",
+      "question_hi": "साइलेंट वैली राष्ट्रीय उद्यान कहाँ स्थित है?",
+      "answer_state_id": "state_kl",
+      "explanation_hi": "साइलेंट वैली → केरल (पलक्कड़) — शेर की पूँछ वाले मकाक के लिए।"
+    },
+    {
+      "id": "np_bandipur",
+      "category": "parks",
+      "category_hi": "National Parks",
+      "question_hi": "बांदीपुर राष्ट्रीय उद्यान कहाँ स्थित है?",
+      "answer_state_id": "state_ka",
+      "explanation_hi": "बांदीपुर → कर्नाटक।"
+    },
+    {
+      "id": "np_namdapha",
+      "category": "parks",
+      "category_hi": "National Parks",
+      "question_hi": "नामदफा राष्ट्रीय उद्यान कहाँ स्थित है?",
+      "answer_state_id": "state_ar",
+      "explanation_hi": "नामदफा → अरुणाचल प्रदेश — चारों बड़ी बिल्लियाँ पाई जाती हैं।"
+    },
+    {
+      "id": "np_khang",
+      "category": "parks",
+      "category_hi": "National Parks",
+      "question_hi": "कंचनजंगा राष्ट्रीय उद्यान कहाँ स्थित है?",
+      "answer_state_id": "state_sk",
+      "explanation_hi": "कंचनजंगा → सिक्किम — भारत की एकमात्र मिश्रित UNESCO धरोहर।"
+    },
+    {
+      "id": "np_southbutton",
+      "category": "parks",
+      "category_hi": "National Parks",
+      "question_hi": "साउथ बटन द्वीप (भारत का सबसे छोटा NP) कहाँ है?",
+      "answer_state_id": "ut_an",
+      "explanation_hi": "साउथ बटन → अंडमान और निकोबार (0.03 वर्ग किमी)।"
+    },
+    {
+      "id": "lake_wular",
+      "category": "lakes",
+      "category_hi": "झीलें",
+      "question_hi": "वुलर झील (भारत की सबसे बड़ी मीठे पानी की झील) कहाँ है?",
+      "answer_state_id": "ut_jk",
+      "explanation_hi": "वुलर झील → जम्मू और कश्मीर (बांदीपोरा) — झेलम नदी से जुड़ी।"
+    },
+    {
+      "id": "lake_pangong",
+      "category": "lakes",
+      "category_hi": "झीलें",
+      "question_hi": "पेंगोंग त्सो झील कहाँ स्थित है?",
+      "answer_state_id": "ut_la",
+      "explanation_hi": "पेंगोंग त्सो → लद्दाख — उच्च अक्षांशीय खारे पानी की झील।"
+    },
+    {
+      "id": "lake_chilika",
+      "category": "lakes",
+      "category_hi": "झीलें",
+      "question_hi": "चिल्का झील (सबसे बड़ी लैगून झील) कहाँ है?",
+      "answer_state_id": "state_od",
+      "explanation_hi": "चिल्का झील → ओडिशा — भारत की पहली रामसर साइट (1981)।"
+    },
+    {
+      "id": "lake_sambhar",
+      "category": "lakes",
+      "category_hi": "झीलें",
+      "question_hi": "सांभर झील (सबसे बड़ी अंतःस्थलीय खारी झील) कहाँ है?",
+      "answer_state_id": "state_rj",
+      "explanation_hi": "सांभर झील → राजस्थान — नमक उत्पादन के लिए प्रसिद्ध।"
+    },
+    {
+      "id": "lake_loktak",
+      "category": "lakes",
+      "category_hi": "झीलें",
+      "question_hi": "लोकटक झील कहाँ स्थित है?",
+      "answer_state_id": "state_mn",
+      "explanation_hi": "लोकटक झील → मणिपुर — पूर्वोत्तर की सबसे बड़ी मीठे पानी की झील।"
+    },
+    {
+      "id": "lake_kolleru",
+      "category": "lakes",
+      "category_hi": "झीलें",
+      "question_hi": "कोल्लेरू झील कहाँ स्थित है?",
+      "answer_state_id": "state_ap",
+      "explanation_hi": "कोल्लेरू झील → आंध्र प्रदेश — कृष्णा और गोदावरी डेल्टा के बीच।"
+    },
+    {
+      "id": "lake_vembanad",
+      "category": "lakes",
+      "category_hi": "झीलें",
+      "question_hi": "वेम्बनाड झील (भारत की सबसे लंबी झील) कहाँ है?",
+      "answer_state_id": "state_kl",
+      "explanation_hi": "वेम्बनाड झील → केरल — प्रसिद्ध नेहरू ट्रॉफी स्नेक बोट रेस।"
+    },
+    {
+      "id": "lake_lonar",
+      "category": "lakes",
+      "category_hi": "झीलें",
+      "question_hi": "लोनार झील (उल्कापिंड क्रेटर झील) कहाँ है?",
+      "answer_state_id": "state_mh",
+      "explanation_hi": "लोनार झील → महाराष्ट्र (बुलढाणा)।"
+    },
+    {
+      "id": "lake_cholamu",
+      "category": "lakes",
+      "category_hi": "झीलें",
+      "question_hi": "चोलामू झील (भारत की सबसे ऊँची झील) कहाँ है?",
+      "answer_state_id": "state_sk",
+      "explanation_hi": "चोलामू झील → सिक्किम (~5,330 मी., तीस्ता का उद्गम)।"
+    },
+    {
+      "id": "lake_renuka",
+      "category": "lakes",
+      "category_hi": "झीलें",
+      "question_hi": "रेणुका झील (भारत की सबसे छोटी रामसर साइट) कहाँ है?",
+      "answer_state_id": "state_hp",
+      "explanation_hi": "रेणुका झील → हिमाचल प्रदेश (सिरमौर)।"
+    },
+    {
+      "id": "lake_roopkund",
+      "category": "lakes",
+      "category_hi": "झीलें",
+      "question_hi": "रूपकुंड (कंकाल झील) कहाँ स्थित है?",
+      "answer_state_id": "state_uk",
+      "explanation_hi": "रूपकुंड → उत्तराखंड (चमोली)।"
+    },
+    {
+      "id": "lake_hussain",
+      "category": "lakes",
+      "category_hi": "झीलें",
+      "question_hi": "हुसैन सागर झील कहाँ स्थित है?",
+      "answer_state_id": "state_ts",
+      "explanation_hi": "हुसैन सागर → तेलंगाना (हैदराबाद-सिकंदराबाद के बीच)।"
+    },
+    {
+      "id": "lake_bhojtal",
+      "category": "lakes",
+      "category_hi": "झीलें",
+      "question_hi": "भोजताल (अपर लेक) कहाँ स्थित है?",
+      "answer_state_id": "state_mp",
+      "explanation_hi": "भोजताल → मध्य प्रदेश (भोपाल)।"
+    },
+    {
+      "id": "lake_kanwar",
+      "category": "lakes",
+      "category_hi": "झीलें",
+      "question_hi": "कंवर ताल (एशिया की सबसे बड़ी गोखुर झील) कहाँ है?",
+      "answer_state_id": "state_br",
+      "explanation_hi": "कंवर ताल → बिहार (बेगूसराय)।"
+    },
+    {
+      "id": "lake_fulhar",
+      "category": "lakes",
+      "category_hi": "झीलें",
+      "question_hi": "फुलहर झील (गोमती नदी का उद्गम) कहाँ है?",
+      "answer_state_id": "state_up",
+      "explanation_hi": "फुलहर झील → उत्तर प्रदेश (पीलीभीत)।"
+    },
+    {
+      "id": "pass_zojila",
+      "category": "passes",
+      "category_hi": "दर्रे",
+      "question_hi": "जोजी ला दर्रा (श्रीनगर-लेह मार्ग) कहाँ है?",
+      "answer_state_id": "ut_la",
+      "explanation_hi": "जोजी ला → लद्दाख (कारगिल जिला) — जांस्कर श्रेणी में।"
+    },
+    {
+      "id": "pass_banihal",
+      "category": "passes",
+      "category_hi": "दर्रे",
+      "question_hi": "बनिहाल दर्रा (जवाहर सुरंग) कहाँ स्थित है?",
+      "answer_state_id": "ut_jk",
+      "explanation_hi": "बनिहाल दर्रा → जम्मू और कश्मीर — पीर पंजाल श्रेणी।"
+    },
+    {
+      "id": "pass_shipkila",
+      "category": "passes",
+      "category_hi": "दर्रे",
+      "question_hi": "शिपकी ला दर्रा (सतलज प्रवेश द्वार) कहाँ है?",
+      "answer_state_id": "state_hp",
+      "explanation_hi": "शिपकी ला → हिमाचल प्रदेश (किन्नौर)।"
+    },
+    {
+      "id": "pass_rohtang",
+      "category": "passes",
+      "category_hi": "दर्रे",
+      "question_hi": "रोहतांग दर्रा (अटल टनल) कहाँ स्थित है?",
+      "answer_state_id": "state_hp",
+      "explanation_hi": "रोहतांग दर्रा → हिमाचल प्रदेश — कुल्लू को लाहौल-स्पीति से जोड़ता है।"
+    },
+    {
+      "id": "pass_lipulekh",
+      "category": "passes",
+      "category_hi": "दर्रे",
+      "question_hi": "लिपुलेख दर्रा (कैलाश मानसरोवर मार्ग) कहाँ है?",
+      "answer_state_id": "state_uk",
+      "explanation_hi": "लिपुलेख → उत्तराखंड (पिथौरागढ़)।"
+    },
+    {
+      "id": "pass_nathula",
+      "category": "passes",
+      "category_hi": "दर्रे",
+      "question_hi": "नाथू ला दर्रा कहाँ स्थित है?",
+      "answer_state_id": "state_sk",
+      "explanation_hi": "नाथू ला → सिक्किम — भारत-चीन व्यापार मार्ग।"
+    },
+    {
+      "id": "pass_bomdila",
+      "category": "passes",
+      "category_hi": "दर्रे",
+      "question_hi": "बोमडिला दर्रा कहाँ स्थित है?",
+      "answer_state_id": "state_ar",
+      "explanation_hi": "बोमडिला → अरुणाचल प्रदेश।"
+    },
+    {
+      "id": "pass_diphu",
+      "category": "passes",
+      "category_hi": "दर्रे",
+      "question_hi": "दीफू दर्रा (भारत-चीन-म्यांमार मिलन बिंदु) कहाँ है?",
+      "answer_state_id": "state_ar",
+      "explanation_hi": "दीफू दर्रा → अरुणाचल प्रदेश।"
+    },
+    {
+      "id": "pass_tuju",
+      "category": "passes",
+      "category_hi": "दर्रे",
+      "question_hi": "तुजू दर्रा कहाँ स्थित है?",
+      "answer_state_id": "state_mn",
+      "explanation_hi": "तुजू दर्रा → मणिपुर (इम्फाल को म्यांमार से जोड़ता है)।"
+    },
+    {
+      "id": "pass_thalghat",
+      "category": "passes",
+      "category_hi": "दर्रे",
+      "question_hi": "थाल घाट दर्रा (मुंबई-नासिक) कहाँ स्थित है?",
+      "answer_state_id": "state_mh",
+      "explanation_hi": "थाल घाट → महाराष्ट्र (पश्चिमी घाट)।"
+    },
+    {
+      "id": "dam_tehri",
+      "category": "dams",
+      "category_hi": "बाँध",
+      "question_hi": "टिहरी बाँध (भारत का सबसे ऊँचा बाँध) कहाँ है?",
+      "answer_state_id": "state_uk",
+      "explanation_hi": "टिहरी बाँध → उत्तराखंड — भागीरथी और भिलंगना के संगम पर।"
+    },
+    {
+      "id": "dam_hirakud",
+      "category": "dams",
+      "category_hi": "बाँध",
+      "question_hi": "हीराकुंड बाँध (सबसे लंबा बाँध) कहाँ है?",
+      "answer_state_id": "state_od",
+      "explanation_hi": "हीराकुंड → ओडिशा (संबलपुर) — महानदी पर।"
+    },
+    {
+      "id": "dam_kallanai",
+      "category": "dams",
+      "category_hi": "बाँध",
+      "question_hi": "कल्लनई बाँध (भारत का सबसे प्राचीन बाँध) कहाँ है?",
+      "answer_state_id": "state_tn",
+      "explanation_hi": "कल्लनई → तमिलनाडु (तंजावुर) — कावेरी नदी पर।"
+    },
+    {
+      "id": "dam_rihand",
+      "category": "dams",
+      "category_hi": "बाँध",
+      "question_hi": "रिहंद बाँध कहाँ स्थित है?",
+      "answer_state_id": "state_up",
+      "explanation_hi": "रिहंद बाँध → उत्तर प्रदेश (सोनभद्र) — रिहंद नदी पर।"
+    },
+    {
+      "id": "dam_sardar",
+      "category": "dams",
+      "category_hi": "बाँध",
+      "question_hi": "सरदार सरोवर बाँध (नर्मदा नदी) कहाँ है?",
+      "answer_state_id": "state_gj",
+      "explanation_hi": "सरदार सरोवर → गुजरात (एकता नगर/केवड़िया)।"
+    },
+    {
+      "id": "dam_krs",
+      "category": "dams",
+      "category_hi": "बाँध",
+      "question_hi": "कृष्णराज सागर (KRS) बाँध कहाँ है?",
+      "answer_state_id": "state_ka",
+      "explanation_hi": "कृष्णराज सागर → कर्नाटक — कावेरी नदी पर।"
+    },
+    {
+      "id": "dam_idukki",
+      "category": "dams",
+      "category_hi": "बाँध",
+      "question_hi": "इडुक्की आर्च बाँध (पेरियार नदी) कहाँ है?",
+      "answer_state_id": "state_kl",
+      "explanation_hi": "इडुक्की → केरल।"
+    },
+    {
+      "id": "dam_farakka",
+      "category": "dams",
+      "category_hi": "बाँध",
+      "question_hi": "फरक्का बैराज (गंगा नदी) कहाँ स्थित है?",
+      "answer_state_id": "state_wb",
+      "explanation_hi": "फरक्का बैराज → पश्चिम बंगाल (मुर्शिदाबाद)।"
+    },
+    {
+      "id": "dam_gandhi",
+      "category": "dams",
+      "category_hi": "बाँध",
+      "question_hi": "गांधी सागर बाँध (चंबल नदी) कहाँ है?",
+      "answer_state_id": "state_mp",
+      "explanation_hi": "गांधी सागर → मध्य प्रदेश (मंदसौर)।"
+    },
+    {
+      "id": "dam_ranapratap",
+      "category": "dams",
+      "category_hi": "बाँध",
+      "question_hi": "राणा प्रताप सागर बाँध (चंबल नदी) कहाँ है?",
+      "answer_state_id": "state_rj",
+      "explanation_hi": "राणा प्रताप सागर → राजस्थान (चित्तौड़गढ़)।"
+    },
+    {
+      "id": "port_kandla",
+      "category": "ports",
+      "category_hi": "बंदरगाह",
+      "question_hi": "दीनदयाल (कांडला) ज्वारीय बंदरगाह कहाँ है?",
+      "answer_state_id": "state_gj",
+      "explanation_hi": "कांडला बंदरगाह → गुजरात (कच्छ की खाड़ी)।"
+    },
+    {
+      "id": "port_jnpt",
+      "category": "ports",
+      "category_hi": "बंदरगाह",
+      "question_hi": "JNPT / न्हावा शेवा (सबसे बड़ा कंटेनर बंदरगाह) कहाँ है?",
+      "answer_state_id": "state_mh",
+      "explanation_hi": "JNPT → महाराष्ट्र (नवी मुंबई)।"
+    },
+    {
+      "id": "port_mormugao",
+      "category": "ports",
+      "category_hi": "बंदरगाह",
+      "question_hi": "मुरगांव बंदरगाह (जुआरी नदी) कहाँ है?",
+      "answer_state_id": "state_ga",
+      "explanation_hi": "मुरगांव → गोवा।"
+    },
+    {
+      "id": "port_mangalore",
+      "category": "ports",
+      "category_hi": "बंदरगाह",
+      "question_hi": "न्यू मंगलौर बंदरगाह कहाँ स्थित है?",
+      "answer_state_id": "state_ka",
+      "explanation_hi": "न्यू मंगलौर → कर्नाटक।"
+    },
+    {
+      "id": "port_kochi",
+      "category": "ports",
+      "category_hi": "बंदरगाह",
+      "question_hi": "कोच्चि बंदरगाह ('अरब सागर की रानी') कहाँ है?",
+      "answer_state_id": "state_kl",
+      "explanation_hi": "कोच्चि → केरल (वेम्बनाड कयाल)।"
+    },
+    {
+      "id": "port_vizag",
+      "category": "ports",
+      "category_hi": "बंदरगाह",
+      "question_hi": "विशाखापत्तनम (सबसे गहरा प्राकृतिक बंदरगाह) कहाँ है?",
+      "answer_state_id": "state_ap",
+      "explanation_hi": "विशाखापत्तनम → आंध्र प्रदेश।"
+    },
+    {
+      "id": "port_paradip",
+      "category": "ports",
+      "category_hi": "बंदरगाह",
+      "question_hi": "पारादीप बंदरगाह (महानदी डेल्टा) कहाँ है?",
+      "answer_state_id": "state_od",
+      "explanation_hi": "पारादीप → ओडिशा।"
+    },
+    {
+      "id": "port_chennai",
+      "category": "ports",
+      "category_hi": "बंदरगाह",
+      "question_hi": "चेन्नई बंदरगाह (सबसे पुराना कृत्रिम बंदरगाह) कहाँ है?",
+      "answer_state_id": "state_tn",
+      "explanation_hi": "चेन्नई बंदरगाह → तमिलनाडु।"
+    },
+    {
+      "id": "port_kolkata",
+      "category": "ports",
+      "category_hi": "बंदरगाह",
+      "question_hi": "श्यामा प्रसाद मुखर्जी (नदी तटीय) बंदरगाह कहाँ है?",
+      "answer_state_id": "state_wb",
+      "explanation_hi": "कोलकाता-हल्दिया बंदरगाह → पश्चिम बंगाल (हुगली नदी)।"
+    }
+  ]
+}

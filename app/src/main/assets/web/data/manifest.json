@@ -13,21 +13,21 @@
     },
     {
       "id": "districts",
-      "name_hi": "जिले",
+      "name_hi": "जिले (Census 2011 सीमाएँ)",
       "name_en": "Districts",
       "path": "data/districts/",
-      "status": "pending",
-      "source": null,
-      "last_verified": null
+      "status": "partially_verified",
+      "source": "DataMeet Census 2011 · CC-BY-4.0 (नए जिलों की सीमा उपलब्ध नहीं)",
+      "last_verified": "2026-11-29"
     },
     {
       "id": "rivers",
-      "name_hi": "नदियाँ",
+      "name_hi": "नदियाँ (गंगा Pilot + 17 नदियाँ)",
       "name_en": "Rivers",
       "path": "data/rivers/",
-      "status": "pending",
-      "source": null,
-      "last_verified": null
+      "status": "verified",
+      "source": "Natural Earth 10m Rivers · Public Domain (CC0)",
+      "last_verified": "2026-11-29"
     },
     {
       "id": "tributaries",

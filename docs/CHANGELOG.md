@@ -13,6 +13,17 @@
 - कोई भौगोलिक डेटा (नक्शा जानबूझकर खाली)
 - किसी असली फ़ोन पर परीक्षण बाकी है (Milestone 0 APK user के फ़ोन पर जाँची जा रही है)
 
+## 0.3.0-milestone2-4 — State Explorer, Map Lab क्विज़, जिले और गंगा River Lab
+जोड़ा गया:
+- **Milestone 2 (State Explorer + Map Lab क्विज़)**:
+  - `culture/state_explorer.json`: सभी 36 राज्य/UT के लिए पड़ोसी राज्य और परीक्षा-उपयोगी तथ्य
+  - `quiz/quiz_items.json` + `js/quiz-lab.js`: 80 एक-राज्य वाले सवाल (राजधानियाँ, National Parks, झीलें, दर्रे, बाँध, बंदरगाह), सही/गलत राज्य हाइलाइट, व्याख्या कार्ड और `localStorage` Mistake Book
+- **Milestone 3 (जिले — केवल सत्यापित सीमाएँ)**:
+  - `districts/by_state/*.geojson` (921.7 KB कुल, 36 राज्य/UT में 641 Census 2011 जिले, DataMeet CC BY 4.0) — राज्य कार्ड से **"जिले देखें"** बटन द्वारा लोड होता है; 2011 के बाद बने नए जिलों पर साफ़ सूचना दिखती है
+- **Milestone 4 (River Explorer — गंगा Pilot + 17 नदियाँ)**:
+  - `rivers/india_rivers.geojson` (152.8 KB) व `rivers/ganga_pilot.json` (29.2 KB) — Natural Earth 10m (Public Domain CC0)
+  - `js/river-lab.js`: गंगा नदी का Play/Pause/Replay/Speed (1x, 2x, 4x) एनीमेशन और 7 संगम/स्थान markers
+
 ## 0.2.0-milestone1 — 36 राज्य/UT का असली इंटरैक्टिव नक्शा
 जोड़ा गया:
 - 36 राज्य/UT की सत्यापित सीमाएँ (`india_states.geojson`, 265.4 KB; DataMeet `States/Admin2`, CC BY 4.0): 28 राज्य + 8 केंद्रशासित प्रदेश (लद्दाख अलग, जम्मू-कश्मीर अलग, तेलंगाना शामिल, दादरा-नगर हवेली और दमन-दीव एकीकृत)

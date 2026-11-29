@@ -1,0 +1,185 @@
+{
+  "source": "DataMeet Census 2011 (CC BY 4.0)",
+  "states": {
+    "state_ap": {
+      "count": 13,
+      "file": "data/districts/by_state/state_ap.geojson",
+      "bytes": 27806
+    },
+    "state_ar": {
+      "count": 16,
+      "file": "data/districts/by_state/state_ar.geojson",
+      "bytes": 18232
+    },
+    "state_as": {
+      "count": 27,
+      "file": "data/districts/by_state/state_as.geojson",
+      "bytes": 30148
+    },
+    "state_br": {
+      "count": 38,
+      "file": "data/districts/by_state/state_br.geojson",
+      "bytes": 42763
+    },
+    "state_cg": {
+      "count": 18,
+      "file": "data/districts/by_state/state_cg.geojson",
+      "bytes": 29001
+    },
+    "state_ga": {
+      "count": 2,
+      "file": "data/districts/by_state/state_ga.geojson",
+      "bytes": 1998
+    },
+    "state_gj": {
+      "count": 26,
+      "file": "data/districts/by_state/state_gj.geojson",
+      "bytes": 60258
+    },
+    "state_hp": {
+      "count": 12,
+      "file": "data/districts/by_state/state_hp.geojson",
+      "bytes": 14578
+    },
+    "state_hr": {
+      "count": 21,
+      "file": "data/districts/by_state/state_hr.geojson",
+      "bytes": 22598
+    },
+    "state_jh": {
+      "count": 24,
+      "file": "data/districts/by_state/state_jh.geojson",
+      "bytes": 28729
+    },
+    "state_ka": {
+      "count": 30,
+      "file": "data/districts/by_state/state_ka.geojson",
+      "bytes": 54338
+    },
+    "state_kl": {
+      "count": 14,
+      "file": "data/districts/by_state/state_kl.geojson",
+      "bytes": 13586
+    },
+    "state_mh": {
+      "count": 35,
+      "file": "data/districts/by_state/state_mh.geojson",
+      "bytes": 69949
+    },
+    "state_ml": {
+      "count": 7,
+      "file": "data/districts/by_state/state_ml.geojson",
+      "bytes": 6540
+    },
+    "state_mn": {
+      "count": 9,
+      "file": "data/districts/by_state/state_mn.geojson",
+      "bytes": 9470
+    },
+    "state_mp": {
+      "count": 50,
+      "file": "data/districts/by_state/state_mp.geojson",
+      "bytes": 87081
+    },
+    "state_mz": {
+      "count": 8,
+      "file": "data/districts/by_state/state_mz.geojson",
+      "bytes": 7243
+    },
+    "state_nl": {
+      "count": 11,
+      "file": "data/districts/by_state/state_nl.geojson",
+      "bytes": 8454
+    },
+    "state_od": {
+      "count": 30,
+      "file": "data/districts/by_state/state_od.geojson",
+      "bytes": 44029
+    },
+    "state_pb": {
+      "count": 20,
+      "file": "data/districts/by_state/state_pb.geojson",
+      "bytes": 24786
+    },
+    "state_rj": {
+      "count": 33,
+      "file": "data/districts/by_state/state_rj.geojson",
+      "bytes": 63307
+    },
+    "state_sk": {
+      "count": 4,
+      "file": "data/districts/by_state/state_sk.geojson",
+      "bytes": 2939
+    },
+    "state_tn": {
+      "count": 32,
+      "file": "data/districts/by_state/state_tn.geojson",
+      "bytes": 51105
+    },
+    "state_tr": {
+      "count": 4,
+      "file": "data/districts/by_state/state_tr.geojson",
+      "bytes": 3992
+    },
+    "state_ts": {
+      "count": 10,
+      "file": "data/districts/by_state/state_ts.geojson",
+      "bytes": 20100
+    },
+    "state_uk": {
+      "count": 13,
+      "file": "data/districts/by_state/state_uk.geojson",
+      "bytes": 16109
+    },
+    "state_up": {
+      "count": 71,
+      "file": "data/districts/by_state/state_up.geojson",
+      "bytes": 94825
+    },
+    "state_wb": {
+      "count": 19,
+      "file": "data/districts/by_state/state_wb.geojson",
+      "bytes": 43666
+    },
+    "ut_an": {
+      "count": 3,
+      "file": "data/districts/by_state/ut_an.geojson",
+      "bytes": 12764
+    },
+    "ut_ch": {
+      "count": 1,
+      "file": "data/districts/by_state/ut_ch.geojson",
+      "bytes": 472
+    },
+    "ut_dl": {
+      "count": 9,
+      "file": "data/districts/by_state/ut_dl.geojson",
+      "bytes": 3856
+    },
+    "ut_dnhdd": {
+      "count": 3,
+      "file": "data/districts/by_state/ut_dnhdd.geojson",
+      "bytes": 1786
+    },
+    "ut_jk": {
+      "count": 22,
+      "file": "data/districts/by_state/ut_jk.geojson",
+      "bytes": 21035
+    },
+    "ut_la": {
+      "count": 1,
+      "file": "data/districts/by_state/ut_la.geojson",
+      "bytes": 1271
+    },
+    "ut_ld": {
+      "count": 1,
+      "file": "data/districts/by_state/ut_ld.geojson",
+      "bytes": 1777
+    },
+    "ut_py": {
+      "count": 4,
+      "file": "data/districts/by_state/ut_py.geojson",
+      "bytes": 3187
+    }
+  }
+}

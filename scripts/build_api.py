@@ -32,9 +32,10 @@ def build_api() -> None:
         data_files = []
 
         if mod_dir.is_dir():
-            for file_path in sorted(mod_dir.iterdir()):
+            for file_path in sorted(mod_dir.rglob("*")):
                 if file_path.is_file() and file_path.suffix.lower() in {".json", ".geojson"}:
-                    rel_target = f"api/v1/data/{mod_id}/{file_path.name}"
+                    rel_sub = file_path.relative_to(mod_dir).as_posix()
+                    rel_target = f"api/v1/data/{mod_id}/{rel_sub}"
                     dest = OUT_DIR / rel_target
                     dest.parent.mkdir(parents=True, exist_ok=True)
                     shutil.copy2(file_path, dest)
