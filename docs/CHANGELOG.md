@@ -11,5 +11,11 @@
 
 अभी नहीं है / जाँचा नहीं गया:
 - कोई भौगोलिक डेटा (नक्शा जानबूझकर खाली)
-- GitHub Actions पर APK build अभी तक चलाकर जाँचा नहीं गया
-- किसी असली फ़ोन पर परीक्षण नहीं हुआ
+- किसी असली फ़ोन पर परीक्षण बाकी है (Milestone 0 APK user के फ़ोन पर जाँची जा रही है)
+
+## 0.1.0-milestone0 — पहला सफल CI Build
+जोड़ा / सुधारा गया:
+- `stage2a.zip` की फ़ाइलें repository के मुख्य फ़ोल्डर में extract की गईं (`README.md` सुरक्षित)
+- `.gitignore` जोड़ा गया (build outputs, keystores, और build-time Leaflet assets को बाहर रखने के लिए)
+- `.github/workflows/build-apk.yml` को repo root से build करने और `android-actions/setup-android@v3` के लिए अपडेट किया गया (हटाया गया `tools` पैकेज हटाकर `platform-tools`, `platforms;android-34`, `build-tools;34.0.0` सेट किए गए)
+- GitHub Actions पर debug APK सफलतापूर्वक बनी (`Run 46221734038`) और `latest-apk` Release में publish हुई
