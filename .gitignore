@@ -17,3 +17,6 @@ keystore.properties
 
 # Fetched third-party web libraries (downloaded & hash-verified at build time)
 app/src/main/assets/web/lib/leaflet/
+
+# Generated static API site (built & deployed by GitHub Actions)
+public-api/

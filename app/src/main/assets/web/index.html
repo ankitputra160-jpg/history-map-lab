@@ -6,27 +6,36 @@
   <meta http-equiv="Content-Security-Policy"
         content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'">
   <title>हिस्ट्री मैप लैब</title>
+  <link rel="icon" href="data:,">
   <link rel="stylesheet" href="lib/leaflet/leaflet.css">
   <link rel="stylesheet" href="css/app.css">
 </head>
 <body>
   <header class="topbar">
     <h1>हिस्ट्री मैप लैब</h1>
-    <span class="badge">Stage 2A · नींव</span>
+    <div class="topbar-actions">
+      <button id="fontToggle" class="icon-btn" type="button" aria-label="अक्षर बड़े या छोटे करें">अ+</button>
+      <span class="badge">Stage 2A · नींव</span>
+    </div>
   </header>
 
   <main class="map-wrap">
     <div id="map" role="application" aria-label="भारत का नक्शा"></div>
   </main>
 
-  <section class="panel" aria-live="polite">
-    <p id="status" class="status">लोड हो रहा है…</p>
-    <p class="notice">
-      नक्शा अभी जानबूझकर खाली है: सत्यापित राज्य/UT सीमा-डेटा (GeoJSON) अगले चरण में
-      जोड़ा जाएगा। कोई नकली या अनुमानित सीमा नहीं दिखाई जा रही।
-    </p>
-    <h2>डेटा की स्थिति</h2>
-    <ul id="modules" class="modules"></ul>
+  <section id="infoPanel" class="panel" aria-live="polite">
+    <div class="panel-bar">
+      <p id="status" class="status">लोड हो रहा है…</p>
+      <button id="panelToggle" class="toggle-btn" type="button" aria-expanded="true">छुपाएँ ▾</button>
+    </div>
+    <div class="panel-body">
+      <p class="notice">
+        नक्शा अभी जानबूझकर खाली है: सत्यापित राज्य/UT सीमा-डेटा (GeoJSON) अगले चरण में
+        जोड़ा जाएगा। कोई नकली या अनुमानित सीमा नहीं दिखाई जा रही।
+      </p>
+      <h2>डेटा की स्थिति</h2>
+      <ul id="modules" class="modules"></ul>
+    </div>
   </section>
 
   <!-- Leaflet is placed in lib/leaflet/ by scripts/fetch_leaflet.sh during the build. -->

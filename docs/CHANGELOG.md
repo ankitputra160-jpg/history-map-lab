@@ -13,9 +13,11 @@
 - कोई भौगोलिक डेटा (नक्शा जानबूझकर खाली)
 - किसी असली फ़ोन पर परीक्षण बाकी है (Milestone 0 APK user के फ़ोन पर जाँची जा रही है)
 
-## 0.1.0-milestone0 — पहला सफल CI Build
+## 0.1.0-milestone0 — पहला सफल CI Build, कोड सुधार और फ्री Static API
 जोड़ा / सुधारा गया:
 - `stage2a.zip` की फ़ाइलें repository के मुख्य फ़ोल्डर में extract की गईं (`README.md` सुरक्षित)
-- `.gitignore` जोड़ा गया (build outputs, keystores, और build-time Leaflet assets को बाहर रखने के लिए)
+- `.gitignore` जोड़ा गया (build outputs, keystores, build-time Leaflet assets, और `public-api/` को बाहर रखने के लिए)
 - `.github/workflows/build-apk.yml` को repo root से build करने और `android-actions/setup-android@v3` के लिए अपडेट किया गया (हटाया गया `tools` पैकेज हटाकर `platform-tools`, `platforms;android-34`, `build-tools;34.0.0` सेट किए गए)
-- GitHub Actions पर debug APK सफलतापूर्वक बनी (`Run 46221734038`) और `latest-apk` Release में publish हुई
+- `MainActivity.kt`: Android 5–6 (API 21–23) के लिए `shouldOverrideUrlLoading` fallback, `statusBarColor` को topbar (`#0F766E`) से मिलाया गया, और lifecycle `isInitialized` जाँच जोड़ी गई
+- Web UI (`map-core.js`, `app.js`, `app.css`, `index.html`): भारत के लिए `maxBounds` और "भारत" Reset View बटन, पैनल को छुपाने/दिखाने (collapsible) की सुविधा, `अ+`/`अ-` फ़ॉन्ट आकार टॉगल, `HML.map` सहेजना, और `manifest.modules` जाँच जोड़ी गई
+- फ्री Public Static JSON API ढाँचा (`scripts/build_api.py` + `.github/workflows/deploy-api.yml`): GitHub Pages के ज़रिए बिना API Key के मुफ्त `api/v1/manifest.json` और 13 मॉड्यूल endpoints

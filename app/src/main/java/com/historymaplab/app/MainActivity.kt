@@ -2,6 +2,8 @@ package com.historymaplab.app
 
 import android.annotation.SuppressLint
 import android.content.pm.ApplicationInfo
+import android.graphics.Color
+import android.net.Uri
 import android.os.Bundle
 import android.view.ViewGroup
 import android.webkit.WebResourceRequest
@@ -24,6 +26,8 @@ class MainActivity : android.app.Activity() {
     @SuppressLint("SetJavaScriptEnabled")
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
+        @Suppress("DEPRECATION")
+        window.statusBarColor = Color.parseColor(TOPBAR_COLOR)
 
         val assetLoader = WebViewAssetLoader.Builder()
             .setDomain(HOST)
@@ -48,11 +52,18 @@ class MainActivity : android.app.Activity() {
                     request: WebResourceRequest
                 ): WebResourceResponse? = assetLoader.shouldInterceptRequest(request.url)
 
-                // Keep navigation inside the app's own origin only.
+                // Keep navigation inside the app's own origin only (API 24+).
                 override fun shouldOverrideUrlLoading(
                     view: WebView,
                     request: WebResourceRequest
-                ): Boolean = request.url.host != HOST
+                ): Boolean = shouldBlockUrl(request.url)
+
+                // Fallback for Android 5.0–6.0 (API 21–23).
+                @Deprecated("Deprecated in API 24")
+                override fun shouldOverrideUrlLoading(
+                    view: WebView,
+                    url: String
+                ): Boolean = shouldBlockUrl(Uri.parse(url))
             }
         }
 
@@ -65,34 +76,43 @@ class MainActivity : android.app.Activity() {
         }
     }
 
+    private fun shouldBlockUrl(uri: Uri?): Boolean = uri?.host != HOST
+
     override fun onSaveInstanceState(outState: Bundle) {
         super.onSaveInstanceState(outState)
-        webView.saveState(outState)
+        if (::webView.isInitialized) webView.saveState(outState)
     }
 
     override fun onPause() {
-        webView.onPause()
+        if (::webView.isInitialized) webView.onPause()
         super.onPause()
     }
 
     override fun onResume() {
         super.onResume()
-        webView.onResume()
+        if (::webView.isInitialized) webView.onResume()
     }
 
     @Suppress("DEPRECATION")
     override fun onBackPressed() {
-        if (webView.canGoBack()) webView.goBack() else super.onBackPressed()
+        if (::webView.isInitialized && webView.canGoBack()) {
+            webView.goBack()
+        } else {
+            super.onBackPressed()
+        }
     }
 
     override fun onDestroy() {
-        (webView.parent as? ViewGroup)?.removeView(webView)
-        webView.destroy()
+        if (::webView.isInitialized) {
+            (webView.parent as? ViewGroup)?.removeView(webView)
+            webView.destroy()
+        }
         super.onDestroy()
     }
 
     private companion object {
         const val HOST = "appassets.androidplatform.net"
         const val START_URL = "https://$HOST/assets/web/index.html"
+        const val TOPBAR_COLOR = "#0F766E"
     }
 }

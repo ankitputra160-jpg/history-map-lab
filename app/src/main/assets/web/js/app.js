@@ -1,9 +1,12 @@
 /* Bootstrap: starts the map and shows which datasets are still pending. */
 (function () {
   'use strict';
-  var HML = window.HML || {};
+  var HML = (window.HML = window.HML || {});
   var statusEl = document.getElementById('status');
   var listEl = document.getElementById('modules');
+  var panelEl = document.getElementById('infoPanel');
+  var panelToggleEl = document.getElementById('panelToggle');
+  var fontToggleEl = document.getElementById('fontToggle');
 
   var STATUS_LABELS = {
     pending: 'डेटा प्रतीक्षित',
@@ -17,6 +20,9 @@
   }
 
   function renderModules(manifest) {
+    if (!manifest || !Array.isArray(manifest.modules)) {
+      throw new Error('manifest.modules सूची मान्य नहीं है');
+    }
     manifest.modules.forEach(function (m) {
       var li = document.createElement('li');
       var name = document.createElement('span');
@@ -30,11 +36,29 @@
     });
   }
 
+  if (panelToggleEl && panelEl) {
+    panelToggleEl.addEventListener('click', function () {
+      var collapsed = panelEl.classList.toggle('collapsed');
+      panelToggleEl.textContent = collapsed ? 'दिखाएँ ▴' : 'छुपाएँ ▾';
+      panelToggleEl.setAttribute('aria-expanded', String(!collapsed));
+      if (HML.map) {
+        setTimeout(function () { HML.map.invalidateSize(); }, 50);
+      }
+    });
+  }
+
+  if (fontToggleEl) {
+    fontToggleEl.addEventListener('click', function () {
+      var large = document.body.classList.toggle('font-lg');
+      fontToggleEl.textContent = large ? 'अ-' : 'अ+';
+    });
+  }
+
   if (typeof L === 'undefined') {
     setStatus('Leaflet लोड नहीं हुआ। Build के दौरान scripts/fetch_leaflet.sh सफल होना चाहिए।', 'error');
   } else {
     try {
-      HML.mapCore.create('map');
+      HML.map = HML.mapCore.create('map');
       setStatus('नक्शे का ढाँचा चालू है (अभी कोई सीमा-डेटा नहीं)।', 'ok');
     } catch (e) {
       setStatus('नक्शा शुरू नहीं हो सका: ' + e.message, 'error');
