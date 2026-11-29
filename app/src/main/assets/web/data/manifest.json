@@ -7,9 +7,9 @@
       "name_hi": "राज्य और केंद्रशासित प्रदेश",
       "name_en": "States and Union Territories",
       "path": "data/states/",
-      "status": "pending",
-      "source": null,
-      "last_verified": null
+      "status": "verified",
+      "source": "DataMeet Community (States/Admin2) · CC-BY-4.0",
+      "last_verified": "2026-11-29"
     },
     {
       "id": "districts",
